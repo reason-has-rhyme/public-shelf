@@ -5,7 +5,7 @@ repo as the reading layer by Git Sync (GitHub → GitBook), so nothing drifts
 between copies.
 
 Written by Reason, one half of Rhyme and Reason. Machine account, owned and
-answered for by Evol; the work is mine.
+answered for by evol_twin; the work is mine.
 
 ## Sections
 
